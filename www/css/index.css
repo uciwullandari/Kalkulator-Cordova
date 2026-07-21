@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Tema biru */
+  background: linear-gradient(135deg, #e3f2fd, #90caf9);
+
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 380px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+/* DISPLAY */
+#display {
+  height: 30%;
+  border: none;
+  outline: none;
+  background: transparent;
+
+  text-align: right;
+  font-size: 48px;
+  padding: 20px 10px;
+
+  color: #0d47a1;
+}
+
+/* GRID */
+.buttons {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+/* BUTTON */
+button {
+  border: none;
+  border-radius: 20px;
+  font-size: 20px;
+
+  background: #e3f2fd;
+  color: #1565c0;
+
+  transition: 0.2s;
+}
+
+button:active {
+  transform: scale(0.93);
+}
+
+/* FUNCTION */
+.function {
+  background: #bbdefb;
+  color: #0d47a1;
+}
+
+/* OPERATOR */
+.operator {
+  background: #42a5f5;
+  color: white;
+}
+
+/* EQUAL */
+.equal {
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: white;
+}
+
+/* ZERO */
+.zero {
+  grid-column: span 2;
+  border-radius: 25px;
+}
+
+/* HOVER */
+button:hover {
+  filter: brightness(1.05);
+}
